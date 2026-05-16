@@ -1,0 +1,29 @@
+{
+  "environment": {
+    "mode": "local MapReduce runner simulating Hadoop Streaming shuffle/sort",
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "input": "data\\iot_logs.csv",
+  "rows": 50000,
+  "jobs": [
+    {
+      "job": "sensor_counts",
+      "output": "outputs\\mapreduce_sensor_counts.tsv",
+      "seconds": 0.560938,
+      "emitted_pairs": 50000
+    },
+    {
+      "job": "warning_error_by_building",
+      "output": "outputs\\mapreduce_warning_error_by_building.tsv",
+      "seconds": 0.433761,
+      "emitted_pairs": 7319
+    },
+    {
+      "job": "top_devices",
+      "output": "outputs\\mapreduce_top_devices.tsv",
+      "seconds": 0.511098,
+      "emitted_pairs": 50000
+    }
+  ]
+}

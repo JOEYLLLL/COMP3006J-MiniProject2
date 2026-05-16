@@ -1,0 +1,15 @@
+{
+  "environment": {
+    "mode": "Ray local mode with remote tasks",
+    "python": "3.12.13",
+    "ray": "2.55.1",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "input": "data\\iot_logs.csv",
+  "rows": 50000,
+  "chunk_size": 5000,
+  "partitions": 10,
+  "abnormal_devices": 226,
+  "seconds": 9.336804,
+  "output": "outputs\\ray_abnormal_devices.csv"
+}
